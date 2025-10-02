@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930125917277",
+    "project_id": "university-cost-sharing-app",
+    "storage_bucket": "university-cost-sharing-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930125917277:android:399e39ef8dbd7bf2c5b1b4",
+        "android_client_info": {
+          "package_name": "com.example.university_cost_sharing_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc920MIIDP0oaEAN4CAci8S7XLCsc7fsM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
